@@ -1,0 +1,1996 @@
+{
+  "desktop-1920": {
+    "vw": 1920,
+    "scrollW": 1920,
+    "overflowX": 0,
+    "offenders": [
+      {
+        "tag": "div",
+        "cls": "ticker-track flex gap-10 whitespace-nowrap relative z-10",
+        "left": -37,
+        "right": 1883,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": -37,
+        "right": 153,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 1840,
+        "right": 2046,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 2038,
+        "right": 2046,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 2086,
+        "right": 2268,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 2260,
+        "right": 2268,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 2308,
+        "right": 2481,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 2473,
+        "right": 2481,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 2521,
+        "right": 2686,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 2678,
+        "right": 2686,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 2726,
+        "right": 2857,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 2849,
+        "right": 2857,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 2897,
+        "right": 2996,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 2987,
+        "right": 2996,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 3036,
+        "right": 3217,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 3209,
+        "right": 3217,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex gap-3 pb-1",
+        "left": 320,
+        "right": 3612,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex-shrink-0 flex flex-col justify-between p-9 relative overflow-hidd",
+        "left": 1856,
+        "right": 2356,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-start justify-between relative z-10",
+        "left": 1892,
+        "right": 2320,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "px-3 py-1 uppercase",
+        "left": 2221,
+        "right": 2320,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "absolute bottom-0 right-0 select-none pointer-events-none leading-none",
+        "left": 2179,
+        "right": 2356,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col gap-2 relative z-10",
+        "left": 1892,
+        "right": 2320,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "h3",
+        "cls": "leading-tight uppercase",
+        "left": 1892,
+        "right": 2320,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "p",
+        "cls": "uppercase",
+        "left": 1892,
+        "right": 2320,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex-shrink-0 flex flex-col justify-between p-9 relative overflow-hidd",
+        "left": 2368,
+        "right": 2868,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-start justify-between relative z-10",
+        "left": 2404,
+        "right": 2832,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 2404,
+        "right": 2416,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "px-3 py-1 uppercase",
+        "left": 2773,
+        "right": 2832,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "absolute bottom-0 right-0 select-none pointer-events-none leading-none",
+        "left": 2657,
+        "right": 2868,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col gap-2 relative z-10",
+        "left": 2404,
+        "right": 2832,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "w-6 h-0.5",
+        "left": 2404,
+        "right": 2428,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "h3",
+        "cls": "leading-tight uppercase",
+        "left": 2404,
+        "right": 2832,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "p",
+        "cls": "uppercase",
+        "left": 2404,
+        "right": 2832,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex-shrink-0 flex flex-col justify-between p-9 relative overflow-hidd",
+        "left": 2880,
+        "right": 3380,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-start justify-between relative z-10",
+        "left": 2916,
+        "right": 3344,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 2916,
+        "right": 2928,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "px-3 py-1 uppercase",
+        "left": 3259,
+        "right": 3344,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "absolute bottom-0 right-0 select-none pointer-events-none leading-none",
+        "left": 3183,
+        "right": 3380,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col gap-2 relative z-10",
+        "left": 2916,
+        "right": 3344,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "w-6 h-0.5",
+        "left": 2916,
+        "right": 2940,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "h3",
+        "cls": "leading-tight uppercase",
+        "left": 2916,
+        "right": 3344,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "p",
+        "cls": "uppercase",
+        "left": 2916,
+        "right": 3344,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex-shrink-0 flex items-center justify-center",
+        "left": 3392,
+        "right": 3612,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "a",
+        "cls": "flex flex-col items-center gap-4 text-center",
+        "left": 3476,
+        "right": 3528,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "uppercase",
+        "left": 3476,
+        "right": 3528,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "br",
+        "cls": "",
+        "left": 3528,
+        "right": 3528,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "w-10 h-10 flex items-center justify-center border rounded-full transit",
+        "left": 3482,
+        "right": 3522,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "absolute -right-24 -bottom-24 pointer-events-none hidden md:block",
+        "left": 1366,
+        "right": 2016,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "svg",
+        "cls": "[object SVGAnimatedString]",
+        "left": 1366,
+        "right": 2016,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "circle",
+        "cls": "[object SVGAnimatedString]",
+        "left": 1398,
+        "right": 1984,
+        "clippedByAncestor": true
+      }
+    ],
+    "containers": [
+      {
+        "cls": "max-w-[1280px] mx-auto flex items-center justify-between py-",
+        "w": 1280
+      },
+      {
+        "cls": "relative z-10 max-w-[1280px] mx-auto w-full pt-10 flex-1 fle",
+        "w": 1280
+      },
+      {
+        "cls": "max-w-sm leading-relaxed",
+        "w": 295
+      },
+      {
+        "cls": "relative z-10 max-w-[1280px] mx-auto w-full pt-10 flex items",
+        "w": 1280
+      },
+      {
+        "cls": "reveal max-w-[1280px] mx-auto in",
+        "w": 1280
+      },
+      {
+        "cls": "reveal max-w-[1280px] mx-auto in",
+        "w": 1280
+      },
+      {
+        "cls": "reveal max-w-[1280px] mx-auto mb-14 in",
+        "w": 1280
+      },
+      {
+        "cls": "work-scroll overflow-x-auto max-w-[1280px] mx-auto",
+        "w": 1280
+      },
+      {
+        "cls": "max-w-[1280px] mx-auto",
+        "w": 1280
+      },
+      {
+        "cls": "px-3 py-1 rounded-full uppercase truncate max-w-full",
+        "w": 94
+      },
+      {
+        "cls": "px-3 py-1 rounded-full uppercase truncate max-w-full",
+        "w": 100
+      },
+      {
+        "cls": "reveal max-w-[1280px] mx-auto relative z-10 in",
+        "w": 1280
+      },
+      {
+        "cls": "space-y-8 max-w-5xl mb-20",
+        "w": 1024
+      },
+      {
+        "cls": "reveal max-w-[1280px] mx-auto in",
+        "w": 1280
+      },
+      {
+        "cls": "max-w-[1280px] mx-auto flex flex-col md:flex-row items-cente",
+        "w": 1280
+      }
+    ],
+    "grids": [
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-12 mb-16",
+        "cols": 12
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-3 gap-x-4 gap-y-8 pt-12",
+        "cols": 3
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-12 mb-20",
+        "cols": 12
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-6 py-9 c",
+        "cols": 12
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-6 py-9 c",
+        "cols": 12
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-6 py-9 c",
+        "cols": 12
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-6 py-9 c",
+        "cols": 12
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-12",
+        "cols": 12
+      },
+      {
+        "cls": "reveal grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-1",
+        "cols": 12
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-10 md:ga",
+        "cols": 12
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-10 md:ga",
+        "cols": 12
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-12 mb-20",
+        "cols": 12
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-2 gap-x-4 gap-y-10 pt-12",
+        "cols": 2
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-16",
+        "cols": 12
+      },
+      {
+        "cls": "grid grid-cols-4 gap-x-4 gap-y-8",
+        "cols": 4
+      }
+    ],
+    "targets": [],
+    "contrast": [
+      {
+        "text": "O que fazemos não é adicionar.",
+        "color": "rgb(13, 13, 13)",
+        "size": 72,
+        "ratio": 2.11,
+        "need": 3
+      },
+      {
+        "text": "É conectar.",
+        "color": "rgba(13, 13, 13, 0.38)",
+        "size": 72,
+        "ratio": 1.55,
+        "need": 3
+      },
+      {
+        "text": "É alinhar.",
+        "color": "rgba(13, 13, 13, 0.38)",
+        "size": 72,
+        "ratio": 1.69,
+        "need": 3
+      },
+      {
+        "text": "É tornar coerente o que já existe.",
+        "color": "rgba(13, 13, 13, 0.38)",
+        "size": 72,
+        "ratio": 1.79,
+        "need": 3
+      }
+    ],
+    "headings": {
+      "h1": 352,
+      "h2": 128,
+      "h3": 18
+    },
+    "images": [
+      {
+        "src": "carpentrybr.jpg",
+        "alt": "Site Carpentrybr",
+        "w": 738,
+        "h": 461,
+        "natural": null,
+        "distortionPct": null
+      },
+      {
+        "src": "grupo-segura.jpg",
+        "alt": "Site Grupo Segura",
+        "w": 738,
+        "h": 461,
+        "natural": null,
+        "distortionPct": null
+      }
+    ],
+    "clipped": [],
+    "expected": {
+      "container": 1280,
+      "margin": 320,
+      "cols": 12
+    }
+  },
+  "tablet-768": {
+    "vw": 768,
+    "scrollW": 768,
+    "overflowX": 0,
+    "offenders": [
+      {
+        "tag": "div",
+        "cls": "ticker-track flex gap-10 whitespace-nowrap relative z-10",
+        "left": -14,
+        "right": 754,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": -14,
+        "right": 176,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 684,
+        "right": 857,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 848,
+        "right": 857,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 897,
+        "right": 1062,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 1053,
+        "right": 1062,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 1102,
+        "right": 1233,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 1225,
+        "right": 1233,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 1273,
+        "right": 1371,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 1363,
+        "right": 1371,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 1411,
+        "right": 1593,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 1585,
+        "right": 1593,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 1633,
+        "right": 1823,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 1814,
+        "right": 1823,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 1863,
+        "right": 2069,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 2061,
+        "right": 2069,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 2109,
+        "right": 2291,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 2282,
+        "right": 2291,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 2331,
+        "right": 2504,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 2495,
+        "right": 2504,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 2544,
+        "right": 2709,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 2700,
+        "right": 2709,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 2749,
+        "right": 2880,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 2872,
+        "right": 2880,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 2920,
+        "right": 3018,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 3010,
+        "right": 3018,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 3058,
+        "right": 3240,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 3232,
+        "right": 3240,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex gap-3 pb-1",
+        "left": 48,
+        "right": 2140,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex-shrink-0 flex flex-col justify-between p-9 relative overflow-hidd",
+        "left": 672,
+        "right": 972,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-start justify-between relative z-10",
+        "left": 708,
+        "right": 936,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "px-3 py-1 uppercase",
+        "left": 870,
+        "right": 936,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "absolute bottom-0 right-0 select-none pointer-events-none leading-none",
+        "left": 780,
+        "right": 972,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col gap-2 relative z-10",
+        "left": 708,
+        "right": 936,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "h3",
+        "cls": "leading-tight uppercase",
+        "left": 708,
+        "right": 936,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "p",
+        "cls": "uppercase",
+        "left": 708,
+        "right": 936,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex-shrink-0 flex flex-col justify-between p-9 relative overflow-hidd",
+        "left": 984,
+        "right": 1284,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-start justify-between relative z-10",
+        "left": 1020,
+        "right": 1248,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 1020,
+        "right": 1032,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "px-3 py-1 uppercase",
+        "left": 1149,
+        "right": 1248,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "absolute bottom-0 right-0 select-none pointer-events-none leading-none",
+        "left": 1107,
+        "right": 1284,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col gap-2 relative z-10",
+        "left": 1020,
+        "right": 1248,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "w-6 h-0.5",
+        "left": 1020,
+        "right": 1044,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "h3",
+        "cls": "leading-tight uppercase",
+        "left": 1020,
+        "right": 1248,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "p",
+        "cls": "uppercase",
+        "left": 1020,
+        "right": 1248,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex-shrink-0 flex flex-col justify-between p-9 relative overflow-hidd",
+        "left": 1296,
+        "right": 1596,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-start justify-between relative z-10",
+        "left": 1332,
+        "right": 1560,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 1332,
+        "right": 1344,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "px-3 py-1 uppercase",
+        "left": 1501,
+        "right": 1560,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "absolute bottom-0 right-0 select-none pointer-events-none leading-none",
+        "left": 1385,
+        "right": 1596,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col gap-2 relative z-10",
+        "left": 1332,
+        "right": 1560,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "w-6 h-0.5",
+        "left": 1332,
+        "right": 1356,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "h3",
+        "cls": "leading-tight uppercase",
+        "left": 1332,
+        "right": 1560,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "p",
+        "cls": "uppercase",
+        "left": 1332,
+        "right": 1560,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex-shrink-0 flex flex-col justify-between p-9 relative overflow-hidd",
+        "left": 1608,
+        "right": 1908,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-start justify-between relative z-10",
+        "left": 1644,
+        "right": 1872,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 1644,
+        "right": 1656,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "px-3 py-1 uppercase",
+        "left": 1787,
+        "right": 1872,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "absolute bottom-0 right-0 select-none pointer-events-none leading-none",
+        "left": 1711,
+        "right": 1908,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col gap-2 relative z-10",
+        "left": 1644,
+        "right": 1872,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "w-6 h-0.5",
+        "left": 1644,
+        "right": 1668,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "h3",
+        "cls": "leading-tight uppercase",
+        "left": 1644,
+        "right": 1872,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "p",
+        "cls": "uppercase",
+        "left": 1644,
+        "right": 1872,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex-shrink-0 flex items-center justify-center",
+        "left": 1920,
+        "right": 2140,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "a",
+        "cls": "flex flex-col items-center gap-4 text-center",
+        "left": 2004,
+        "right": 2056,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "uppercase",
+        "left": 2004,
+        "right": 2056,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "br",
+        "cls": "",
+        "left": 2056,
+        "right": 2056,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "w-10 h-10 flex items-center justify-center border rounded-full transit",
+        "left": 2010,
+        "right": 2050,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "absolute -right-24 -bottom-24 pointer-events-none hidden md:block",
+        "left": 442,
+        "right": 864,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "svg",
+        "cls": "[object SVGAnimatedString]",
+        "left": 442,
+        "right": 864,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "circle",
+        "cls": "[object SVGAnimatedString]",
+        "left": 504,
+        "right": 801,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "circle",
+        "cls": "[object SVGAnimatedString]",
+        "left": 463,
+        "right": 842,
+        "clippedByAncestor": true
+      }
+    ],
+    "containers": [
+      {
+        "cls": "max-w-[1280px] mx-auto flex items-center justify-between py-",
+        "w": 672
+      },
+      {
+        "cls": "relative z-10 max-w-[1280px] mx-auto w-full pt-10 flex-1 fle",
+        "w": 672
+      },
+      {
+        "cls": "max-w-sm leading-relaxed",
+        "w": 293
+      },
+      {
+        "cls": "relative z-10 max-w-[1280px] mx-auto w-full pt-10 flex items",
+        "w": 672
+      },
+      {
+        "cls": "reveal max-w-[1280px] mx-auto in",
+        "w": 672
+      },
+      {
+        "cls": "reveal max-w-[1280px] mx-auto in",
+        "w": 672
+      },
+      {
+        "cls": "reveal max-w-[1280px] mx-auto mb-14 in",
+        "w": 672
+      },
+      {
+        "cls": "work-scroll overflow-x-auto max-w-[1280px] mx-auto",
+        "w": 672
+      },
+      {
+        "cls": "max-w-[1280px] mx-auto",
+        "w": 672
+      },
+      {
+        "cls": "px-3 py-1 rounded-full uppercase truncate max-w-full",
+        "w": 94
+      },
+      {
+        "cls": "px-3 py-1 rounded-full uppercase truncate max-w-full",
+        "w": 100
+      },
+      {
+        "cls": "reveal max-w-[1280px] mx-auto relative z-10 in",
+        "w": 672
+      },
+      {
+        "cls": "space-y-8 max-w-5xl mb-20",
+        "w": 672
+      },
+      {
+        "cls": "reveal max-w-[1280px] mx-auto in",
+        "w": 672
+      },
+      {
+        "cls": "max-w-[1280px] mx-auto flex flex-col md:flex-row items-cente",
+        "w": 672
+      }
+    ],
+    "grids": [
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-12 mb-16",
+        "cols": 8
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-3 gap-x-4 gap-y-8 pt-12",
+        "cols": 3
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-12 mb-20",
+        "cols": 8
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-6 py-9 c",
+        "cols": 8
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-6 py-9 c",
+        "cols": 8
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-6 py-9 c",
+        "cols": 8
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-6 py-9 c",
+        "cols": 8
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-12",
+        "cols": 8
+      },
+      {
+        "cls": "reveal grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-1",
+        "cols": 8
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-10 md:ga",
+        "cols": 8
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-10 md:ga",
+        "cols": 8
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-12 mb-20",
+        "cols": 8
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-2 gap-x-4 gap-y-10 pt-12",
+        "cols": 2
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-16",
+        "cols": 8
+      },
+      {
+        "cls": "grid grid-cols-4 gap-x-4 gap-y-8",
+        "cols": 4
+      }
+    ],
+    "targets": [],
+    "contrast": [
+      {
+        "text": "O que fazemos não é adicionar.",
+        "color": "rgb(13, 13, 13)",
+        "size": 31,
+        "ratio": 2.36,
+        "need": 3
+      },
+      {
+        "text": "É conectar.",
+        "color": "rgba(13, 13, 13, 0.38)",
+        "size": 31,
+        "ratio": 1.57,
+        "need": 3
+      },
+      {
+        "text": "É alinhar.",
+        "color": "rgba(13, 13, 13, 0.38)",
+        "size": 31,
+        "ratio": 1.67,
+        "need": 3
+      },
+      {
+        "text": "É tornar coerente o que já existe.",
+        "color": "rgba(13, 13, 13, 0.38)",
+        "size": 31,
+        "ratio": 1.74,
+        "need": 3
+      }
+    ],
+    "headings": {
+      "h1": 142,
+      "h2": 54,
+      "h3": 18
+    },
+    "images": [
+      {
+        "src": "carpentrybr.jpg",
+        "alt": "Site Carpentrybr",
+        "w": 326,
+        "h": 204,
+        "natural": null,
+        "distortionPct": null
+      },
+      {
+        "src": "grupo-segura.jpg",
+        "alt": "Site Grupo Segura",
+        "w": 326,
+        "h": 204,
+        "natural": null,
+        "distortionPct": null
+      }
+    ],
+    "clipped": [],
+    "expected": {
+      "container": 672,
+      "margin": 48,
+      "cols": 8
+    }
+  },
+  "mobile-390": {
+    "vw": 390,
+    "scrollW": 390,
+    "overflowX": 0,
+    "offenders": [
+      {
+        "tag": "div",
+        "cls": "ticker-track flex gap-10 whitespace-nowrap relative z-10",
+        "left": -7,
+        "right": 383,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": -7,
+        "right": 183,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 223,
+        "right": 429,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 421,
+        "right": 429,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 469,
+        "right": 650,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 642,
+        "right": 650,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 690,
+        "right": 864,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 855,
+        "right": 864,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 904,
+        "right": 1068,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 1060,
+        "right": 1068,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 1108,
+        "right": 1240,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 1232,
+        "right": 1240,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 1280,
+        "right": 1378,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 1370,
+        "right": 1378,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 1418,
+        "right": 1600,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 1591,
+        "right": 1600,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 1640,
+        "right": 1830,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 1821,
+        "right": 1830,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 1870,
+        "right": 2076,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 2068,
+        "right": 2076,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 2116,
+        "right": 2297,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 2289,
+        "right": 2297,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 2337,
+        "right": 2511,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 2502,
+        "right": 2511,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 2551,
+        "right": 2715,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 2707,
+        "right": 2715,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 2755,
+        "right": 2887,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 2879,
+        "right": 2887,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 2927,
+        "right": 3025,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 3017,
+        "right": 3025,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "flex items-center gap-10 flex-shrink-0 uppercase",
+        "left": 3065,
+        "right": 3247,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 3238,
+        "right": 3247,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex gap-3 pb-1",
+        "left": 16,
+        "right": 2108,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex-shrink-0 flex flex-col justify-between p-9 relative overflow-hidd",
+        "left": 328,
+        "right": 628,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-start justify-between relative z-10",
+        "left": 364,
+        "right": 592,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "px-3 py-1 uppercase",
+        "left": 493,
+        "right": 592,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "absolute bottom-0 right-0 select-none pointer-events-none leading-none",
+        "left": 422,
+        "right": 628,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col gap-2 relative z-10",
+        "left": 364,
+        "right": 592,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "h3",
+        "cls": "leading-tight uppercase",
+        "left": 364,
+        "right": 592,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "p",
+        "cls": "uppercase",
+        "left": 364,
+        "right": 592,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex-shrink-0 flex flex-col justify-between p-9 relative overflow-hidd",
+        "left": 640,
+        "right": 940,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-start justify-between relative z-10",
+        "left": 676,
+        "right": 904,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 676,
+        "right": 688,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "px-3 py-1 uppercase",
+        "left": 838,
+        "right": 904,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "absolute bottom-0 right-0 select-none pointer-events-none leading-none",
+        "left": 748,
+        "right": 940,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col gap-2 relative z-10",
+        "left": 676,
+        "right": 904,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "w-6 h-0.5",
+        "left": 676,
+        "right": 700,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "h3",
+        "cls": "leading-tight uppercase",
+        "left": 676,
+        "right": 904,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "p",
+        "cls": "uppercase",
+        "left": 676,
+        "right": 904,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex-shrink-0 flex flex-col justify-between p-9 relative overflow-hidd",
+        "left": 952,
+        "right": 1252,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-start justify-between relative z-10",
+        "left": 988,
+        "right": 1216,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 988,
+        "right": 1000,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "px-3 py-1 uppercase",
+        "left": 1117,
+        "right": 1216,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "absolute bottom-0 right-0 select-none pointer-events-none leading-none",
+        "left": 1075,
+        "right": 1252,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col gap-2 relative z-10",
+        "left": 988,
+        "right": 1216,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "w-6 h-0.5",
+        "left": 988,
+        "right": 1012,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "h3",
+        "cls": "leading-tight uppercase",
+        "left": 988,
+        "right": 1216,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "p",
+        "cls": "uppercase",
+        "left": 988,
+        "right": 1216,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex-shrink-0 flex flex-col justify-between p-9 relative overflow-hidd",
+        "left": 1264,
+        "right": 1564,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-start justify-between relative z-10",
+        "left": 1300,
+        "right": 1528,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 1300,
+        "right": 1312,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "px-3 py-1 uppercase",
+        "left": 1469,
+        "right": 1528,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "absolute bottom-0 right-0 select-none pointer-events-none leading-none",
+        "left": 1353,
+        "right": 1564,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col gap-2 relative z-10",
+        "left": 1300,
+        "right": 1528,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "w-6 h-0.5",
+        "left": 1300,
+        "right": 1324,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "h3",
+        "cls": "leading-tight uppercase",
+        "left": 1300,
+        "right": 1528,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "p",
+        "cls": "uppercase",
+        "left": 1300,
+        "right": 1528,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex-shrink-0 flex flex-col justify-between p-9 relative overflow-hidd",
+        "left": 1576,
+        "right": 1876,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex items-start justify-between relative z-10",
+        "left": 1612,
+        "right": 1840,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "left": 1612,
+        "right": 1624,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "px-3 py-1 uppercase",
+        "left": 1755,
+        "right": 1840,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "absolute bottom-0 right-0 select-none pointer-events-none leading-none",
+        "left": 1679,
+        "right": 1876,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex flex-col gap-2 relative z-10",
+        "left": 1612,
+        "right": 1840,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "w-6 h-0.5",
+        "left": 1612,
+        "right": 1636,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "h3",
+        "cls": "leading-tight uppercase",
+        "left": 1612,
+        "right": 1840,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "p",
+        "cls": "uppercase",
+        "left": 1612,
+        "right": 1840,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "div",
+        "cls": "flex-shrink-0 flex items-center justify-center",
+        "left": 1888,
+        "right": 2108,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "a",
+        "cls": "flex flex-col items-center gap-4 text-center",
+        "left": 1972,
+        "right": 2024,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "uppercase",
+        "left": 1972,
+        "right": 2024,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "br",
+        "cls": "",
+        "left": 2024,
+        "right": 2024,
+        "clippedByAncestor": true
+      },
+      {
+        "tag": "span",
+        "cls": "w-10 h-10 flex items-center justify-center border rounded-full transit",
+        "left": 1978,
+        "right": 2018,
+        "clippedByAncestor": true
+      }
+    ],
+    "containers": [
+      {
+        "cls": "max-w-[1280px] mx-auto flex items-center justify-between py-",
+        "w": 358
+      },
+      {
+        "cls": "relative z-10 max-w-[1280px] mx-auto w-full pt-10 flex-1 fle",
+        "w": 358
+      },
+      {
+        "cls": "max-w-sm leading-relaxed",
+        "w": 358
+      },
+      {
+        "cls": "relative z-10 max-w-[1280px] mx-auto w-full pt-10 flex items",
+        "w": 358
+      },
+      {
+        "cls": "reveal max-w-[1280px] mx-auto in",
+        "w": 358
+      },
+      {
+        "cls": "reveal max-w-[1280px] mx-auto in",
+        "w": 358
+      },
+      {
+        "cls": "reveal max-w-[1280px] mx-auto mb-14 in",
+        "w": 358
+      },
+      {
+        "cls": "work-scroll overflow-x-auto max-w-[1280px] mx-auto",
+        "w": 358
+      },
+      {
+        "cls": "max-w-[1280px] mx-auto",
+        "w": 358
+      },
+      {
+        "cls": "px-3 py-1 rounded-full uppercase truncate max-w-full",
+        "w": 94
+      },
+      {
+        "cls": "px-3 py-1 rounded-full uppercase truncate max-w-full",
+        "w": 100
+      },
+      {
+        "cls": "reveal max-w-[1280px] mx-auto relative z-10 in",
+        "w": 358
+      },
+      {
+        "cls": "space-y-8 max-w-5xl mb-20",
+        "w": 358
+      },
+      {
+        "cls": "reveal max-w-[1280px] mx-auto in",
+        "w": 358
+      },
+      {
+        "cls": "max-w-[1280px] mx-auto flex flex-col md:flex-row items-cente",
+        "w": 358
+      }
+    ],
+    "grids": [
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-12 mb-16",
+        "cols": 4
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-3 gap-x-4 gap-y-8 pt-12",
+        "cols": 4
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-12 mb-20",
+        "cols": 4
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-6 py-9 c",
+        "cols": 4
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-6 py-9 c",
+        "cols": 4
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-6 py-9 c",
+        "cols": 4
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-6 py-9 c",
+        "cols": 4
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-12",
+        "cols": 4
+      },
+      {
+        "cls": "reveal grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-1",
+        "cols": 4
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-10 md:ga",
+        "cols": 4
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-10 md:ga",
+        "cols": 4
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-12 mb-20",
+        "cols": 4
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-2 gap-x-4 gap-y-10 pt-12",
+        "cols": 4
+      },
+      {
+        "cls": "grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-x-4 gap-y-16",
+        "cols": 4
+      },
+      {
+        "cls": "grid grid-cols-4 gap-x-4 gap-y-8",
+        "cols": 4
+      }
+    ],
+    "targets": [],
+    "contrast": [
+      {
+        "text": "O que fazemos não é adicionar.",
+        "color": "rgb(13, 13, 13)",
+        "size": 29,
+        "ratio": 2.2,
+        "need": 3
+      },
+      {
+        "text": "É conectar.",
+        "color": "rgba(13, 13, 13, 0.38)",
+        "size": 29,
+        "ratio": 1.54,
+        "need": 3
+      },
+      {
+        "text": "É alinhar.",
+        "color": "rgba(13, 13, 13, 0.38)",
+        "size": 29,
+        "ratio": 1.65,
+        "need": 3
+      },
+      {
+        "text": "É tornar coerente o que já existe.",
+        "color": "rgba(13, 13, 13, 0.38)",
+        "size": 29,
+        "ratio": 1.73,
+        "need": 3
+      }
+    ],
+    "headings": {
+      "h1": 80,
+      "h2": 40,
+      "h3": 18
+    },
+    "images": [
+      {
+        "src": "carpentrybr.jpg",
+        "alt": "Site Carpentrybr",
+        "w": 356,
+        "h": 223,
+        "natural": null,
+        "distortionPct": null
+      },
+      {
+        "src": "grupo-segura.jpg",
+        "alt": "Site Grupo Segura",
+        "w": 356,
+        "h": 223,
+        "natural": null,
+        "distortionPct": null
+      }
+    ],
+    "clipped": [],
+    "expected": {
+      "container": 358,
+      "margin": 16,
+      "cols": 4
+    }
+  }
+}
